@@ -1,69 +1,40 @@
+# =========================
 # Python
+# =========================
 __pycache__/
-*.py[cod]
+*.pyc
 *.pyo
 *.pyd
-*.pyc
 
-# Virtual environment
+# =========================
+# Virtual Environment
+# =========================
 venv/
-.env/
+env/
+ENV/
 
+# =========================
 # Streamlit
-.streamlit/config.toml
+# =========================
+.streamlit/
 
-# Jupyter Notebooks
-*.ipynb
-
-# VS Code
-.vscode/
-
-# macOS
-.DS_Store
-
-# Logs
-*.log
-
-# Environment variables
+# =========================
+# Environment Variables
+# =========================
 .env
 
-# Cache
-.cache/
+# =========================
+# Logs
+# =========================
+*.log
 
-# Test results
-htmlcov/
-coverage.xml
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
 
-# Misc
-*.sqlite3
-*.db
-
-# Ignore data files
-*.csv
-*.tsv
-*.parquet
-*.h5
-*.json
-
-# Ignore output folders
-output/
-outputs/
-
-# Ignore model files
-*.pkl
-*.joblib
-
-# Ignore images
-*.png
-*.jpg
-*.jpeg
-*.gif
-
-# But keep screenshots folder
-!screenshots/
-!screenshots/*.png
-
-# Ignore temporary files
-*.tmp
-*.swp
-*.bak
+# =========================
+# Geo Cache (if saved later)
+# =========================
+geo_cache.json
